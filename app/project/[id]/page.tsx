@@ -271,7 +271,7 @@ The design system is used across 15+ internal projects and has reduced developme
               <h2 className="text-3xl font-bold text-foreground mb-6">
                 Project Gallery
               </h2>
-              <div className="grid md:grid-cols-2 gap-6">
+              <div className="grid md:grid-cols-2 gap-6 mb-12">
                 {project.gallery.map((image, index) => (
                   <div key={index} className="rounded-xl overflow-hidden">
                     <img

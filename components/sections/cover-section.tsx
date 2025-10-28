@@ -25,7 +25,7 @@ const CoverSection = () => {
     },
     {
       icon: Mail,
-      href: "mailto:hello@example.com",
+      href: "noda.mohanad22@gmail.com",
       label: "Email",
       color: "hover:text-accent",
     },
